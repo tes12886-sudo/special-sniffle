@@ -116,6 +116,7 @@ jobs:
           Write-Host "rap.md berhasil dipindah ke: $agentDir\rap.md" -ForegroundColor Yellow
 
           opencode service set hostname 0.0.0.0
+          opencode pair
           Write-Host 'OpenCode terinstall & hostname 0.0.0.0 sudah di-set! - rapz rdp' -ForegroundColor Green
 
       - name: Keep Session Alive
